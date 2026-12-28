@@ -158,6 +158,7 @@ jobs:
       - selftest-virtualenv
       - selftest-pyproject
       - selftest-pipaudit-fail
+      - selftest-locked
 
     runs-on: ubuntu-latest
 
